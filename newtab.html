@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Premium New Tab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Image Selector -->
+  <div class="image-selector">
+    <button id="dropdownBtn" class="pill-btn">
+      Select Img <span>▾</span>
+    </button>
+
+    <div id="dropdown" class="img-dropdown">
+      <img src="images/car1.jpg" data-img="images/car1.jpg">
+      <img src="images/car2.jpg" data-img="images/car2.jpg">
+      <img src="images/car3.jpg" data-img="images/car3.jpg">
+    </div>
+  </div>
+
+  <!-- Search -->
+  <form class="search-box" action="https://www.google.com/search">
+    <input type="text" name="q" placeholder="Search..." />
+  </form>
+
+  <!-- Clock -->
+  <div class="clock-wrap">
+    <div class="clock">
+      <div class="hand hour" id="hour"></div>
+      <div class="hand minute" id="minute"></div>
+      <div class="hand second" id="second"></div>
+      <div class="center-dot"></div>
+    </div>
+
+    <div class="date pill-btn" id="date"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
